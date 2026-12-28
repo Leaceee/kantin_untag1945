@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "150785659761",
+    "project_id": "kantinuntag-4c3c6",
+    "storage_bucket": "kantinuntag-4c3c6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150785659761:android:b62f3d854c3059d21f9cd0",
+        "android_client_info": {
+          "package_name": "com.kantinuntag.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "150785659761-r898potqp0pt3p63sj0lqf4s3b7lrtk8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kantinuntag.app",
+            "certificate_hash": "3756d83f059f37f9fcc0505f84f8cf09c09d3ff0"
+          }
+        },
+        {
+          "client_id": "150785659761-s3blho2bpjkvpupqclb2ihrsfjn3ruuf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kantinuntag.app",
+            "certificate_hash": "04d43cf4bd45acd672a02ac58f4d1c10c05e1c00"
+          }
+        },
+        {
+          "client_id": "150785659761-prue73tk7t3tlk17h29bhcfbuij5kkfu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIs0E16wLbfbPBbn_p3EpVu8-RDGBQPEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "150785659761-prue73tk7t3tlk17h29bhcfbuij5kkfu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "150785659761-a832u0hqigg88kq2rkd3b8pi9ib6dj24.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutterTugasEtsKelompok2"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
